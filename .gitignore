@@ -1,0 +1,16 @@
+# Compiled binaries
+db
+db.exe
+*.o
+*.obj
+
+# IDE files
+.vscode/
+.idea/
+
+# Git
+.git
+
+# OS files
+.DS_Store
+Thumbs.db

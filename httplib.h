@@ -8397,7 +8397,7 @@ inline bool range_error(Request &req, Response &res) {
         res.content_length_ ? res.content_length_ : res.body.size());
 
     std::vector<std::pair<ssize_t, ssize_t>> processed_ranges;
-    size_t overping_count = 0;
+    size_t overwrapping_count = 0;
 
     // NOTE: The following Range check is based on '14.2. Range' in RFC 9110
     // 'HTTP Semantics' to avoid potential denial-of-service attacks.

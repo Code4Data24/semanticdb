@@ -1,0 +1,9 @@
+
+.git
+.gitignore
+.vscode/
+.idea/
+db
+db.exe
+*.o
+*.obj
